@@ -33,3 +33,13 @@ For your own archive, pass its extracted directory. It must contain flat block_<
 The range is the smallest and largest listed slot. Gaps are allowed. The tool checks listed file contents only. It does not establish chain completeness, authenticate a manifest, or inspect unlisted files.
 
 For available Solana slot ranges and delivery details, see [NoLimitNodes Historical Blocks](https://nolimitnodes.com/products/historical-blocks).
+
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [pumpfun-historical-data](https://github.com/no-limit-nodes/pumpfun-historical-data): Pump.fun historical data sample with DuckDB backtesting recipes
+- [hyperliquid-historical-data](https://github.com/no-limit-nodes/hyperliquid-historical-data): Hyperliquid historical data sample with DuckDB backtesting recipes
+- [nolimitnodes-solana-data-examples](https://github.com/no-limit-nodes/nolimitnodes-solana-data-examples): DuckDB and Python examples for Solana swap and block datasets
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
